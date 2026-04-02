@@ -1,0 +1,2106 @@
+fileFormatVersion: 2
+guid: cc99faa3762194948a4dab7c734eda97
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3586621420706859958
+    second: FullTilesSet_0
+  - first:
+      213: 1738970514549370399
+    second: FullTilesSet_1
+  - first:
+      213: -1083664151719054040
+    second: FullTilesSet_2
+  - first:
+      213: 7707033169812932712
+    second: FullTilesSet_3
+  - first:
+      213: -3460790121504093911
+    second: FullTilesSet_4
+  - first:
+      213: 1790565702970821782
+    second: FullTilesSet_5
+  - first:
+      213: 9029703760264218752
+    second: FullTilesSet_6
+  - first:
+      213: 6641243511536996383
+    second: FullTilesSet_7
+  - first:
+      213: -5080602977228542373
+    second: FullTilesSet_8
+  - first:
+      213: 1628578986815467274
+    second: FullTilesSet_9
+  - first:
+      213: -2911406446419301823
+    second: FullTilesSet_10
+  - first:
+      213: 598278824470104405
+    second: FullTilesSet_11
+  - first:
+      213: 148184336458771630
+    second: FullTilesSet_12
+  - first:
+      213: -5606584863360455555
+    second: FullTilesSet_13
+  - first:
+      213: -1201483680888808223
+    second: FullTilesSet_14
+  - first:
+      213: -3724502908147187899
+    second: FullTilesSet_15
+  - first:
+      213: -4310387005009220658
+    second: FullTilesSet_16
+  - first:
+      213: 4667216924230704676
+    second: FullTilesSet_17
+  - first:
+      213: 3357326810646640995
+    second: FullTilesSet_18
+  - first:
+      213: -1494886395167407154
+    second: FullTilesSet_19
+  - first:
+      213: -6470767723817444959
+    second: FullTilesSet_20
+  - first:
+      213: 1907133451681346525
+    second: FullTilesSet_21
+  - first:
+      213: -2850144261700171848
+    second: FullTilesSet_22
+  - first:
+      213: -2665199342777104060
+    second: FullTilesSet_23
+  - first:
+      213: -2663755219086078430
+    second: FullTilesSet_24
+  - first:
+      213: 3377819081631053515
+    second: FullTilesSet_25
+  - first:
+      213: -8719218563936236300
+    second: FullTilesSet_26
+  - first:
+      213: 2007575020954772781
+    second: FullTilesSet_27
+  - first:
+      213: -6227583040095285887
+    second: FullTilesSet_28
+  - first:
+      213: 3726967042814084138
+    second: FullTilesSet_29
+  - first:
+      213: 2266659173790811338
+    second: FullTilesSet_30
+  - first:
+      213: -7653911859730201056
+    second: FullTilesSet_31
+  - first:
+      213: -5596774757021510742
+    second: FullTilesSet_32
+  - first:
+      213: -6990374145145236482
+    second: FullTilesSet_33
+  - first:
+      213: -457664279626862
+    second: FullTilesSet_34
+  - first:
+      213: 4574605485882201982
+    second: FullTilesSet_35
+  - first:
+      213: 7913668589352036165
+    second: FullTilesSet_36
+  - first:
+      213: 7804350533388272601
+    second: FullTilesSet_37
+  - first:
+      213: -1696137831849821471
+    second: FullTilesSet_38
+  - first:
+      213: 2773583381422076865
+    second: FullTilesSet_39
+  - first:
+      213: -4278060184351820232
+    second: FullTilesSet_40
+  - first:
+      213: -2580302943956421062
+    second: FullTilesSet_41
+  - first:
+      213: -6699445224851569281
+    second: FullTilesSet_42
+  - first:
+      213: -448146509486908825
+    second: FullTilesSet_43
+  - first:
+      213: -4425757476336385733
+    second: FullTilesSet_44
+  - first:
+      213: 1423341659394594791
+    second: FullTilesSet_45
+  - first:
+      213: 3233793203534744050
+    second: FullTilesSet_46
+  - first:
+      213: 7076265666660063836
+    second: FullTilesSet_47
+  - first:
+      213: 5513078218533820794
+    second: FullTilesSet_48
+  - first:
+      213: -110202850635308756
+    second: FullTilesSet_49
+  - first:
+      213: 2017460120853417278
+    second: FullTilesSet_50
+  - first:
+      213: 1129805020890150594
+    second: FullTilesSet_51
+  - first:
+      213: -7834688576877009557
+    second: FullTilesSet_52
+  - first:
+      213: 8249202526121838879
+    second: FullTilesSet_53
+  - first:
+      213: 3158495570749466227
+    second: FullTilesSet_54
+  - first:
+      213: 8455221709440780312
+    second: FullTilesSet_55
+  - first:
+      213: 4932275270623326585
+    second: FullTilesSet_56
+  - first:
+      213: 45203758015284911
+    second: FullTilesSet_57
+  - first:
+      213: 7787115074652892697
+    second: FullTilesSet_58
+  - first:
+      213: 2589404493458399108
+    second: FullTilesSet_59
+  - first:
+      213: 7778659379613724741
+    second: FullTilesSet_60
+  - first:
+      213: 1892980280419769591
+    second: FullTilesSet_61
+  - first:
+      213: -3764689903229000293
+    second: FullTilesSet_62
+  - first:
+      213: 7261170751855272173
+    second: FullTilesSet_63
+  - first:
+      213: 4351306218454020155
+    second: FullTilesSet_64
+  - first:
+      213: -6395657890683178937
+    second: FullTilesSet_65
+  - first:
+      213: -4974382560890905773
+    second: FullTilesSet_66
+  - first:
+      213: -1657851451325160849
+    second: FullTilesSet_67
+  - first:
+      213: -7429843865845924712
+    second: FullTilesSet_68
+  - first:
+      213: -3888337593482921703
+    second: FullTilesSet_69
+  - first:
+      213: -80076563590468691
+    second: FullTilesSet_70
+  - first:
+      213: 6615917246079395128
+    second: FullTilesSet_71
+  - first:
+      213: 1762428765333466021
+    second: FullTilesSet_72
+  - first:
+      213: 4131337230611349252
+    second: FullTilesSet_73
+  - first:
+      213: 7916587944923615069
+    second: FullTilesSet_74
+  - first:
+      213: -4513716891565024635
+    second: FullTilesSet_75
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FullTilesSet_0
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 559
+        width: 41
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bb0a0ded2d36c130800000000000000
+      internalID: 3586621420706859958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_1
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 558
+        width: 22
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1ee7923870122810800000000000000
+      internalID: 1738970514549370399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_2
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 574
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 825f5fc023d06f0f0800000000000000
+      internalID: -1083664151719054040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_3
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 415
+        width: 162
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8684ad695d1e4fa60800000000000000
+      internalID: 7707033169812932712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_4
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 415
+        width: 162
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 929419578bdc8ffc0800000000000000
+      internalID: -3460790121504093911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_5
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 543
+        width: 98
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69cc290250e59d810800000000000000
+      internalID: 1790565702970821782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_6
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 501
+        width: 80
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 088ce818ab3ff4d70800000000000000
+      internalID: 9029703760264218752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_7
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 466
+        width: 50
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f10d70479cf6a2c50800000000000000
+      internalID: 6641243511536996383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_8
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 479
+        width: 98
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5e2089a2821e79b0800000000000000
+      internalID: -5080602977228542373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_9
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 431
+        width: 12
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0f2dcdb5ffd99610800000000000000
+      internalID: 1628578986815467274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_10
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 431
+        width: 12
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14a2564234b9897d0800000000000000
+      internalID: -2911406446419301823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_11
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 431
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 559cd29cb638d4800800000000000000
+      internalID: 598278824470104405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_12
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 431
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eace6ef6ed47e0200800000000000000
+      internalID: 148184336458771630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_13
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 431
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7c615095c86132b0800000000000000
+      internalID: -5606584863360455555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_14
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 431
+        width: 12
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ec913d35f8735fe0800000000000000
+      internalID: -1201483680888808223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_15
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 431
+        width: 12
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54f3afa9658ef4cc0800000000000000
+      internalID: -3724502908147187899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_16
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 431
+        width: 12
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecb27f93bdd6e24c0800000000000000
+      internalID: -4310387005009220658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_17
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 363
+        width: 76
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42e567a801945c040800000000000000
+      internalID: 4667216924230704676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_18
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 394
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 369fc7742fe979e20800000000000000
+      internalID: 3357326810646640995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_19
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 385
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec38b7c6eb8114be0800000000000000
+      internalID: -1494886395167407154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_20
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 394
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a95ccde9073336a0800000000000000
+      internalID: -6470767723817444959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_21
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 385
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd33bb615cf777a10800000000000000
+      internalID: 1907133451681346525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_22
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 394
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b74eba05e04278d0800000000000000
+      internalID: -2850144261700171848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_23
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 385
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4498a2e815f430bd0800000000000000
+      internalID: -2665199342777104060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_24
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 394
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22e08cdcdb0780bd0800000000000000
+      internalID: -2663755219086078430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_25
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 385
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc6b72cee8c60ee20800000000000000
+      internalID: 3377819081631053515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_26
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 191
+        width: 162
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fcc69999ec1ff680800000000000000
+      internalID: -8719218563936236300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_27
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 191
+        width: 162
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d25e4ff48d65cdb10800000000000000
+      internalID: 2007575020954772781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_28
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 191
+        width: 162
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18d8fdd583e2399a0800000000000000
+      internalID: -6227583040095285887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_29
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 191
+        width: 161
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a24858477c8d8b330800000000000000
+      internalID: 3726967042814084138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_30
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 377
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac48ea0628ac47f10800000000000000
+      internalID: 2266659173790811338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_31
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 377
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 026c1aa37b7d7c590800000000000000
+      internalID: -7653911859730201056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_32
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 377
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa31cdfe2034452b0800000000000000
+      internalID: -5596774757021510742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_33
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 377
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef31b8760c33dfe90800000000000000
+      internalID: -6990374145145236482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_34
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 360
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29bbf2bb1cf5efff0800000000000000
+      internalID: -457664279626862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_35
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 351
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e77df8db3734c7f30800000000000000
+      internalID: 4574605485882201982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_36
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 352
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 547ae7257aff2dd60800000000000000
+      internalID: 7913668589352036165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_37
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 360
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d30d3df57f9e4c60800000000000000
+      internalID: 7804350533388272601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_38
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 331
+        width: 12
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ea7d72e0ab1678e0800000000000000
+      internalID: -1696137831849821471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_39
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 319
+        width: 12
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c3f69ce36fbd7620800000000000000
+      internalID: 2773583381422076865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_40
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 326
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 836b7ffade641a4c0800000000000000
+      internalID: -4278060184351820232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_41
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 326
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a36359cb42ce03cd0800000000000000
+      internalID: -2580302943956421062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_42
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 315
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f75098c201ac603a0800000000000000
+      internalID: -6699445224851569281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_43
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 305
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76a93bebf1dd7c9f0800000000000000
+      internalID: -448146509486908825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_44
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 305
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b31c0f0260d8492c0800000000000000
+      internalID: -4425757476336385733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_45
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 316
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e7da32b2b9b0c310800000000000000
+      internalID: 1423341659394594791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_46
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 294
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f9c2c509cdb0ec20800000000000000
+      internalID: 3233793203534744050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_47
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 295
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5ad095d122f33260800000000000000
+      internalID: 7076265666660063836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_48
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 235
+        width: 76
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a79d6a22e63628c40800000000000000
+      internalID: 5513078218533820794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_49
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 203
+        width: 12
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c21a5aa571b787ef0800000000000000
+      internalID: -110202850635308756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_50
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 191
+        width: 12
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3d0cfb7a457ffb10800000000000000
+      internalID: 2017460120853417278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_51
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 138
+        width: 45
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c63c973eafddaf00800000000000000
+      internalID: 1129805020890150594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_52
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 97
+        width: 45
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b656f61df38954390800000000000000
+      internalID: -7834688576877009557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_53
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 138
+        width: 45
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f194fb9cdfd0b7270800000000000000
+      internalID: 8249202526121838879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_54
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 97
+        width: 45
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 376aa27bcfa35db20800000000000000
+      internalID: 3158495570749466227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_55
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 80
+        width: 68
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8188368d85bf65570800000000000000
+      internalID: 8455221709440780312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_56
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 80
+        width: 68
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97172ffe936f27440800000000000000
+      internalID: 4932275270623326585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_57
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 127
+        width: 98
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa68303149890a000800000000000000
+      internalID: 45203758015284911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_58
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 127
+        width: 130
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91e66c907e3611c60800000000000000
+      internalID: 7787115074652892697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_59
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 95
+        width: 34
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48f5364eaa96fe320800000000000000
+      internalID: 2589404493458399108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_60
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 95
+        width: 34
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 540f2ae1e7953fb60800000000000000
+      internalID: 7778659379613724741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_61
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 95
+        width: 34
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fc5d3d1987354a10800000000000000
+      internalID: 1892980280419769591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_62
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 95
+        width: 34
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b95298caa7221cbc0800000000000000
+      internalID: -3764689903229000293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_63
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 56
+        width: 45
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de02ac5d35cd4c460800000000000000
+      internalID: 7261170751855272173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_64
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 56
+        width: 45
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3076e393f1f26c30800000000000000
+      internalID: 4351306218454020155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_65
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 0
+        width: 34
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 740b7e8b80f0e37a0800000000000000
+      internalID: -6395657890683178937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_66
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 0
+        width: 34
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35b13319a6177fab0800000000000000
+      internalID: -4974382560890905773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_67
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 47
+        width: 32
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f62e56183e02ef8e0800000000000000
+      internalID: -1657851451325160849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_68
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 63
+        width: 98
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89c73a77e54e3e890800000000000000
+      internalID: -7429843865845924712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_69
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 63
+        width: 130
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91937ad5f89d90ac0800000000000000
+      internalID: -3888337593482921703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_70
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 31
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dab2b582ac283eef0800000000000000
+      internalID: -80076563590468691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_71
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 31
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83561f3cea570db50800000000000000
+      internalID: 6615917246079395128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_72
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 31
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aba1a3df97657810800000000000000
+      internalID: 1762428765333466021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_73
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 31
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40f7fed8255755930800000000000000
+      internalID: 4131337230611349252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_74
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 15
+        width: 45
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5fcf42cace5ddd60800000000000000
+      internalID: 7916587944923615069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullTilesSet_75
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 15
+        width: 45
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58a169dd66e0c51c0800000000000000
+      internalID: -4513716891565024635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      FullTilesSet_0: 3586621420706859958
+      FullTilesSet_1: 1738970514549370399
+      FullTilesSet_10: -2911406446419301823
+      FullTilesSet_11: 598278824470104405
+      FullTilesSet_12: 148184336458771630
+      FullTilesSet_13: -5606584863360455555
+      FullTilesSet_14: -1201483680888808223
+      FullTilesSet_15: -3724502908147187899
+      FullTilesSet_16: -4310387005009220658
+      FullTilesSet_17: 4667216924230704676
+      FullTilesSet_18: 3357326810646640995
+      FullTilesSet_19: -1494886395167407154
+      FullTilesSet_2: -1083664151719054040
+      FullTilesSet_20: -6470767723817444959
+      FullTilesSet_21: 1907133451681346525
+      FullTilesSet_22: -2850144261700171848
+      FullTilesSet_23: -2665199342777104060
+      FullTilesSet_24: -2663755219086078430
+      FullTilesSet_25: 3377819081631053515
+      FullTilesSet_26: -8719218563936236300
+      FullTilesSet_27: 2007575020954772781
+      FullTilesSet_28: -6227583040095285887
+      FullTilesSet_29: 3726967042814084138
+      FullTilesSet_3: 7707033169812932712
+      FullTilesSet_30: 2266659173790811338
+      FullTilesSet_31: -7653911859730201056
+      FullTilesSet_32: -5596774757021510742
+      FullTilesSet_33: -6990374145145236482
+      FullTilesSet_34: -457664279626862
+      FullTilesSet_35: 4574605485882201982
+      FullTilesSet_36: 7913668589352036165
+      FullTilesSet_37: 7804350533388272601
+      FullTilesSet_38: -1696137831849821471
+      FullTilesSet_39: 2773583381422076865
+      FullTilesSet_4: -3460790121504093911
+      FullTilesSet_40: -4278060184351820232
+      FullTilesSet_41: -2580302943956421062
+      FullTilesSet_42: -6699445224851569281
+      FullTilesSet_43: -448146509486908825
+      FullTilesSet_44: -4425757476336385733
+      FullTilesSet_45: 1423341659394594791
+      FullTilesSet_46: 3233793203534744050
+      FullTilesSet_47: 7076265666660063836
+      FullTilesSet_48: 5513078218533820794
+      FullTilesSet_49: -110202850635308756
+      FullTilesSet_5: 1790565702970821782
+      FullTilesSet_50: 2017460120853417278
+      FullTilesSet_51: 1129805020890150594
+      FullTilesSet_52: -7834688576877009557
+      FullTilesSet_53: 8249202526121838879
+      FullTilesSet_54: 3158495570749466227
+      FullTilesSet_55: 8455221709440780312
+      FullTilesSet_56: 4932275270623326585
+      FullTilesSet_57: 45203758015284911
+      FullTilesSet_58: 7787115074652892697
+      FullTilesSet_59: 2589404493458399108
+      FullTilesSet_6: 9029703760264218752
+      FullTilesSet_60: 7778659379613724741
+      FullTilesSet_61: 1892980280419769591
+      FullTilesSet_62: -3764689903229000293
+      FullTilesSet_63: 7261170751855272173
+      FullTilesSet_64: 4351306218454020155
+      FullTilesSet_65: -6395657890683178937
+      FullTilesSet_66: -4974382560890905773
+      FullTilesSet_67: -1657851451325160849
+      FullTilesSet_68: -7429843865845924712
+      FullTilesSet_69: -3888337593482921703
+      FullTilesSet_7: 6641243511536996383
+      FullTilesSet_70: -80076563590468691
+      FullTilesSet_71: 6615917246079395128
+      FullTilesSet_72: 1762428765333466021
+      FullTilesSet_73: 4131337230611349252
+      FullTilesSet_74: 7916587944923615069
+      FullTilesSet_75: -4513716891565024635
+      FullTilesSet_8: -5080602977228542373
+      FullTilesSet_9: 1628578986815467274
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

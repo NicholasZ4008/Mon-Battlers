@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3b491655dd62bc0488da6eba67194711, type: 3}
+  m_Name: Grasquatch
+  m_EditorClassIdentifier: Assembly-CSharp::Monster
+  _health: 125
+  _physical_attack: 125
+  _physical_defense: 125
+  _elemental_attack: 75
+  _elemental_defense: 100
+  _cunning: 75
+  _willpower: 100
+  _speed: 75
+  _catch_rate: 0
+  _element: 0
